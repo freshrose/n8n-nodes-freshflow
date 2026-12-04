@@ -1,0 +1,60 @@
+{
+  "name": "@freshflow/n8n-nodes-freshflow",
+  "version": "0.1.0",
+  "description": "n8n nodes for FreshFlow CRM: contacts, business cases, offers, invoices, projects, tasks, calendar events, documents, and an instant trigger over FreshFlow webhooks.",
+  "license": "MIT",
+  "homepage": "https://github.com/freshrose/n8n-nodes-freshflow#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/freshrose/n8n-nodes-freshflow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/freshrose/n8n-nodes-freshflow/issues"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "freshflow",
+    "crm"
+  ],
+  "author": {
+    "name": "FreshFlow",
+    "email": "info@freshflow.cz"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "test": "node --test test/*.test.js",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/FreshflowApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Freshflow/Freshflow.node.js",
+      "dist/nodes/FreshflowTrigger/FreshflowTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "0.57.3",
+    "eslint": "9.39.4",
+    "n8n-workflow": "2.48.2",
+    "prettier": "3.8.3",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
