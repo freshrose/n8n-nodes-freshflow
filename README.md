@@ -40,7 +40,9 @@ See the [n8n community nodes documentation](https://docs.n8n.io/integrations/com
 
 The **trigger** needs an API key of a user who may manage webhooks: the firm's Owner or root account, an administrator, or a user with the "webhooks manager" role.
 
-FreshFlow delivers webhooks only to a **public https** address. Your n8n must therefore be reachable from the internet (set `WEBHOOK_URL` on self-hosted n8n). Actions work without this.
+### FreshFlow Trigger setup
+
+FreshFlow delivers webhooks only to a **public https** address, so your n8n must be reachable from the internet. On self-hosted n8n set `WEBHOOK_URL` to its public https address; n8n Cloud works out of the box. Actions work without this. Activating the workflow subscribes in FreshFlow and deactivating it removes the subscription.
 
 ## Development
 

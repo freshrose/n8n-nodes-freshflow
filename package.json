@@ -1,6 +1,6 @@
 {
   "name": "@freshflow/n8n-nodes-freshflow",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n nodes for FreshFlow CRM: contacts, business cases, offers, invoices, projects, tasks, calendar events, documents, and an instant trigger over FreshFlow webhooks.",
   "license": "MIT",
   "homepage": "https://github.com/freshrose/n8n-nodes-freshflow#readme",

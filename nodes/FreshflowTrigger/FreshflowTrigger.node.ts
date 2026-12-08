@@ -72,13 +72,6 @@ export class FreshflowTrigger implements INodeType {
 				description:
 					'Won, lost, finished and the offer and invoice statuses fire on the move into that state only. Choose from the list, or specify IDs using an <a href="https://docs.n8n.io/code/expressions/">expression</a>.',
 			},
-			{
-				displayName:
-					'FreshFlow delivers only to a public https address: n8n must be reachable from the internet (WEBHOOK_URL).',
-				name: 'notice',
-				type: 'notice',
-				default: '',
-			},
 		],
 	};
 

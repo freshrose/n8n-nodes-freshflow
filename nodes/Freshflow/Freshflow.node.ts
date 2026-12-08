@@ -168,7 +168,7 @@ async function run(this: IExecuteFunctions, key: string, i: number): Promise<IDa
 			const name = param<string>('name').trim();
 			const path = key === 'businessCase.find' ? '/calculator/businessCases' : '/projects';
 			const rows = ((await freshflowApiRequest.call(this, 'GET', path, { qs: { fulltext: name, limit: 25 } })) as IDataObject[]) ?? [];
-			const exact = param<boolean>('exact', true);
+			const exact = param<IDataObject>('options', {}).exact !== false;
 			return rows.filter((row) => !exact || String(row.name).trim().toLowerCase() === name.toLowerCase());
 		}
 

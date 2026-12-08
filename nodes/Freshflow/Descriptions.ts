@@ -203,12 +203,21 @@ const businessCase: INodeProperties[] = [
 		displayOptions: show('businessCase', ['create', 'find']),
 	},
 	{
-		displayName: 'Exact Name Only',
-		name: 'exact',
-		type: 'boolean',
-		default: true,
+		displayName: 'Options',
+		name: 'options',
+		type: 'collection',
+		placeholder: 'Add Option',
+		default: {},
 		displayOptions: show('businessCase', ['find']),
-		description: 'Whether to return only cases with exactly this name (otherwise any name containing the text)',
+		options: [
+			{
+				displayName: 'Exact Name Only',
+				name: 'exact',
+				type: 'boolean',
+				default: true,
+				description: 'Whether to return only cases with exactly this name (otherwise any name containing the text). Without this option only exact names are returned.',
+			},
+		],
 	},
 	{
 		displayName: 'Additional Fields',
@@ -405,12 +414,21 @@ const project: INodeProperties[] = [
 		displayOptions: show('project', ['create', 'find']),
 	},
 	{
-		displayName: 'Exact Name Only',
-		name: 'exact',
-		type: 'boolean',
-		default: true,
+		displayName: 'Options',
+		name: 'options',
+		type: 'collection',
+		placeholder: 'Add Option',
+		default: {},
 		displayOptions: show('project', ['find']),
-		description: 'Whether to return only projects with exactly this name (otherwise any name containing the text)',
+		options: [
+			{
+				displayName: 'Exact Name Only',
+				name: 'exact',
+				type: 'boolean',
+				default: true,
+				description: 'Whether to return only projects with exactly this name (otherwise any name containing the text). Without this option only exact names are returned.',
+			},
+		],
 	},
 	{
 		displayName: 'Template Name or ID',
